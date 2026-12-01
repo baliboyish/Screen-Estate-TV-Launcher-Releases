@@ -5,6 +5,7 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/baliboyish/Screen-Estate-TV-Launcher-Releases?label=Download%20APK&style=for-the-badge&color=f59e0b)](https://github.com/baliboyish/Screen-Estate-TV-Launcher-Releases/releases)
 ![Downloader Code](https://img.shields.io/badge/Downloader%20Code-5296203-10b981?style=for-the-badge)
+[![Support Screen Estate on Ko-fi](https://img.shields.io/badge/Support%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/baliboyish)
 
 > **Quick Install on Android TV / Google TV:** Open the **Downloader** app (by AFTVnews) and enter code **`5296203`** (`aftv.news/5296203`) to download the latest APK directly.
 

@@ -4,6 +4,9 @@
 > A minimalist, ad-free Android TV / Google TV launcher built around atmosphere—not algorithmic clutter.
 
 [![Latest Release](https://img.shields.io/github/v/release/baliboyish/Screen-Estate-TV-Launcher-Releases?label=Download%20APK&style=for-the-badge&color=f59e0b)](https://github.com/baliboyish/Screen-Estate-TV-Launcher-Releases/releases)
+![Downloader Code](https://img.shields.io/badge/Downloader%20Code-5296203-10b981?style=for-the-badge)
+
+> **Quick Install on Android TV / Google TV:** Open the **Downloader** app (by AFTVnews) and enter code **`5296203`** (`aftv.news/5296203`) to download the latest APK directly.
 
 ---
 
@@ -48,10 +51,10 @@ Choose from **10 widget layouts**, custom positioning, 5 bundled typefaces, acce
 
 ## Download & Install
 
-1. Download the latest signed APK from [**Releases**](https://github.com/baliboyish/Screen-Estate-TV-Launcher-Releases/releases).
-2. Install on your Android TV / Google TV using:
-   - **On-TV:** Downloader, Send Files to TV, or any TV file manager.
-   - **Via ADB:**
+1. **Fastest way (On-TV Downloader App):**
+   - Open **Downloader** (by AFTVnews) on your Android TV / Google TV and enter code: **`5296203`** (always points to the latest signed release).
+2. **Or download manually:**
+   - Grab `ScreenEstate-TV-Launcher-v1.0.0.apk` from [**Releases**](https://github.com/baliboyish/Screen-Estate-TV-Launcher-Releases/releases) and install via File Manager / Send Files to TV, or via ADB:
      ```bash
      adb install -r -f ScreenEstate-TV-Launcher-v1.0.0.apk
      ```

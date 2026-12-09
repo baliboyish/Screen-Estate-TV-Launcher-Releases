@@ -56,17 +56,18 @@ Track new movie and season releases day by day in a clean overlay, with Movies /
 
 ## Download & Install
 
-### What's new in v1.0.1
-- **Video Playback Mode:** Always / **Idle Only** (pauses while you browse, resumes on idle) / Eco Poster — previous Eco Poster settings migrate automatically
-- **Smoother Apps Drawer:** shared focus animation, deduped scrolling, and a focus halo that hugs each app's artwork
-- **Fix:** Settings navigation in Wallpaper settings no longer escapes to Home
+### What's new in v1.0.2
+- **Recording fix:** screen recordings now report their true duration in players
+- **Video Playback Mode** (from v1.0.1): Always / Idle Only / Eco Poster, with automatic migration from the old Eco Poster setting
+- **Smoother Apps Drawer** (from v1.0.1): shared focus animation, deduped scrolling, and a focus halo that hugs each app's artwork
+- Internal cleanup and performance polish
 
 1. **Fastest way (On-TV Downloader App):**
    - Open **Downloader** (by AFTVnews) on your Android TV / Google TV and enter code: **`5296203`** (always points to the latest signed release).
 2. **Or download manually:**
-   - Grab `ScreenEstate-TV-Launcher-v1.0.1.apk` from [**Releases**](https://github.com/baliboyish/Screen-Estate-TV-Launcher-Releases/releases) and install via File Manager / Send Files to TV, or via ADB:
+   - Grab `ScreenEstate-TV-Launcher-v1.0.2.apk` from [**Releases**](https://github.com/baliboyish/Screen-Estate-TV-Launcher-Releases/releases) and install via File Manager / Send Files to TV, or via ADB:
      ```bash
-     adb install -r -f ScreenEstate-TV-Launcher-v1.0.1.apk
+     adb install -r -f ScreenEstate-TV-Launcher-v1.0.2.apk
      ```
      *(Passing `-f` keeps the launcher on internal storage on TVs with USB adoptable storage so cold boots stay reliable.)*
 3. On first launch, follow the optional **1-screen Quick Setup** to set Screen Estate as your Default Home, enable Notification Access (for Now Playing), or enable Accessibility (for customizable Remote Capture).

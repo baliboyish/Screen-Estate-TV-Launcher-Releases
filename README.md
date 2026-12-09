@@ -17,7 +17,7 @@ Modern TV home screens bury your living room's biggest display under sponsored b
 
 **Screen Estate** flips that around:
 - **Wallpaper first, UI second.** Your TV Home screen stays clean and calm—full-bleed live looping video or crisp photography, with zero ads and zero recommendation rows.
-- **No permanent app-drawer pollution.** Your apps stay tucked away in an on-demand **Apps Drawer** that glides in smoothly only when you press the 4-dot button, and disappears the moment you're back on Home.
+- **No permanent app-drawer pollution.** Your apps stay tucked away in an on-demand **Apps Drawer** that glides in smoothly only when you press the Apps button, and disappears the moment you're back on Home.
 - **Glanceable essentials, only when you want them.** Clock, manual-city weather (zero GPS), live Sports Schedule, and Now Playing media controls—all optional, repositionable, and fade-friendly in Idle mode.
 
 ---
@@ -25,15 +25,15 @@ Modern TV home screens bury your living room's biggest display under sponsored b
 ## Visual Tour (Captured on Sony BRAVIA 4K Google TV)
 
 ### 1. Clean Home Screen
-Full-bleed live video wallpaper (*Milky Way Camp*) paired with the *Capsule Trio* clock & weather widget and a minimal shortcut deck—leaving over 85% of your TV untouched.
+Full-bleed live video wallpaper (*Night Beach*) paired with clock, date, weather & memory widgets and a minimal shortcut deck—leaving most of your TV untouched.
 ![Home Screen](screenshots/01-home-screen.png)
 
 ### 2. On-Demand Apps Drawer
-Your apps live in a dedicated, GPU-accelerated drawer with rounded icons, a shape-hugging focus glow, and **manual D-pad reordering** that never auto-rearranges your tiles.
+Your apps live in a dedicated, GPU-accelerated drawer with rounded icons, a shape-hugging focus glow, buttery 130 ms focus transitions, and **manual D-pad reordering** that never auto-rearranges your tiles.
 ![Apps Drawer](screenshots/02-apps-drawer.png)
 
 ### 3. Bundled Offline Wallpapers (3 Photos + 5 Live Videos)
-Ready out of the box with **3 high-res photos** (*Tokyo Bay*, *Top Hill*, *Tokyo Bay City*) and **5 seamless looping live videos** (*Tokyo Bay BBQ*, *Night Beach*, *Milky Way Camp*, *Japan Rain Koi*, *Beach Cabana*)—plus a local picker for your own photos and videos.
+Ready out of the box with **3 high-res photos** (*Tokyo Bay*, *Top Hill*, *Tokyo Bay City*) and **5 seamless looping live videos** (*Tokyo Bay BBQ*, *Night Beach*, *Milky Way Camp*, *Japan Rain Koi*, *Beach Cabana*)—plus a local picker for your own photos and videos, and a **Video Playback Mode** selector (Always / Idle Only / Eco Poster) for live videos.
 ![Wallpaper Gallery](screenshots/03-wallpaper-gallery.png)
 
 ### 4. Now Playing Music Panel & Smart Audio Yielding
@@ -48,16 +48,25 @@ Check **Today** and **This Week** fixtures across Football, NFL, Tennis, and Mot
 Choose from **10 widget layouts**, custom positioning, 5 bundled typefaces, accent/text color presets, surface opacity, customizable **Remote Capture** buttons (record & screenshot), and built-in **GitHub Releases Update Checker**.
 ![Launcher Settings](screenshots/06-widgets-settings.png)
 
+### 7. Latest Digital — Movies & Seasons
+Track new movie and season releases day by day in a clean overlay, with Movies / Series / On My TV filters—never miss premiere day.
+![Latest Digital](screenshots/07-latest-digital.png)
+
 ---
 
 ## Download & Install
 
+### What's new in v1.0.1
+- **Video Playback Mode:** Always / **Idle Only** (pauses while you browse, resumes on idle) / Eco Poster — previous Eco Poster settings migrate automatically
+- **Smoother Apps Drawer:** shared focus animation, deduped scrolling, and a focus halo that hugs each app's artwork
+- **Fix:** Settings navigation in Wallpaper settings no longer escapes to Home
+
 1. **Fastest way (On-TV Downloader App):**
    - Open **Downloader** (by AFTVnews) on your Android TV / Google TV and enter code: **`5296203`** (always points to the latest signed release).
 2. **Or download manually:**
-   - Grab `ScreenEstate-TV-Launcher-v1.0.0.apk` from [**Releases**](https://github.com/baliboyish/Screen-Estate-TV-Launcher-Releases/releases) and install via File Manager / Send Files to TV, or via ADB:
+   - Grab `ScreenEstate-TV-Launcher-v1.0.1.apk` from [**Releases**](https://github.com/baliboyish/Screen-Estate-TV-Launcher-Releases/releases) and install via File Manager / Send Files to TV, or via ADB:
      ```bash
-     adb install -r -f ScreenEstate-TV-Launcher-v1.0.0.apk
+     adb install -r -f ScreenEstate-TV-Launcher-v1.0.1.apk
      ```
      *(Passing `-f` keeps the launcher on internal storage on TVs with USB adoptable storage so cold boots stay reliable.)*
 3. On first launch, follow the optional **1-screen Quick Setup** to set Screen Estate as your Default Home, enable Notification Access (for Now Playing), or enable Accessibility (for customizable Remote Capture).

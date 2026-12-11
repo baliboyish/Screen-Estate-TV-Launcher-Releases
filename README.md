@@ -32,8 +32,8 @@ Full-bleed live video wallpaper (*Night Beach*) paired with clock, date, weather
 Your apps live in a dedicated, GPU-accelerated drawer with rounded icons, a shape-hugging focus glow, buttery 130 ms focus transitions, and **manual D-pad reordering** that never auto-rearranges your tiles.
 ![Apps Drawer](screenshots/02-apps-drawer.png)
 
-### 3. Bundled Offline Wallpapers (3 Photos + 5 Live Videos)
-Ready out of the box with **3 high-res photos** (*Tokyo Bay*, *Top Hill*, *Tokyo Bay City*) and **5 seamless looping live videos** (*Tokyo Bay BBQ*, *Night Beach*, *Milky Way Camp*, *Japan Rain Koi*, *Beach Cabana*)—plus a local picker for your own photos and videos, and a **Video Playback Mode** selector (Always / Idle Only / Eco Poster) for live videos.
+### 3. Bundled Offline Wallpapers (3 Photos + 7 Live Videos)
+Ready out of the box with **3 high-res photos** (*Tokyo Bay*, *Top Hill*, *Tokyo Bay City*) and **7 seamless looping live videos** (*Tokyo Bay BBQ*, *Night Beach*, *Milky Way Camp*, *Beach Cabana*, *Cliff Beach*, *Gladioator*, *Purple Glow*)—plus a local picker for your own photos and videos, and a **Video Playback Mode** selector (Always / Idle Only / Eco Poster) for live videos.
 ![Wallpaper Gallery](screenshots/03-wallpaper-gallery.png)
 
 ### 4. Now Playing Music Panel & Smart Audio Yielding
@@ -56,18 +56,21 @@ Track new movie and season releases day by day in a clean overlay, with Movies /
 
 ## Download & Install
 
-### What's new in v1.0.2
+### What's new in v1.0.3
 - **Recording fix:** screen recordings now report their true duration in players
+- **Updater fix:** if Android hasn't granted this app's “Install via unknown apps” permission yet, the updater now guides you to the exact Settings toggle and continues automatically when you return
+- **Longer video loops:** loop segment raised from 10s to 30s (Segment Start adjustable), with settings tips to match
+- **Clearer repeat icon:** Loop Song shows “1”, Loop Playlist shows “∞”, Off stays grey even while focused
+- **New bundled wallpapers:** Cliff Beach, Gladioator, and Purple Glow (Japan Rain Koi retired)
 - **Video Playback Mode** (from v1.0.1): Always / Idle Only / Eco Poster, with automatic migration from the old Eco Poster setting
-- **Smoother Apps Drawer** (from v1.0.1): shared focus animation, deduped scrolling, and a focus halo that hugs each app's artwork
 - Internal cleanup and performance polish
 
 1. **Fastest way (On-TV Downloader App):**
    - Open **Downloader** (by AFTVnews) on your Android TV / Google TV and enter code: **`5296203`** (always points to the latest signed release).
 2. **Or download manually:**
-   - Grab `ScreenEstate-TV-Launcher-v1.0.2.apk` from [**Releases**](https://github.com/baliboyish/Screen-Estate-TV-Launcher-Releases/releases) and install via File Manager / Send Files to TV, or via ADB:
+   - Grab `ScreenEstate-TV-Launcher-v1.0.3.apk` from [**Releases**](https://github.com/baliboyish/Screen-Estate-TV-Launcher-Releases/releases) and install via File Manager / Send Files to TV, or via ADB:
      ```bash
-     adb install -r -f ScreenEstate-TV-Launcher-v1.0.2.apk
+     adb install -r -f ScreenEstate-TV-Launcher-v1.0.3.apk
      ```
      *(Passing `-f` keeps the launcher on internal storage on TVs with USB adoptable storage so cold boots stay reliable.)*
 3. On first launch, follow the optional **1-screen Quick Setup** to set Screen Estate as your Default Home, enable Notification Access (for Now Playing), or enable Accessibility (for customizable Remote Capture).

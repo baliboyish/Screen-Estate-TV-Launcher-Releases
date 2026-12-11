@@ -56,8 +56,9 @@ Track new movie and season releases day by day in a clean overlay, with Movies /
 
 ## Download & Install
 
-### What's new in v1.0.4
-- **Smoother updates:** the in-app updater now opens the system installer directly — no more “Open with” chooser when a file manager also handles APK files (especially helpful on generic/OEM TVs)
+### What's new in v1.0.5
+- **More reliable in-app updates:** installs now go through Android's official PackageInstaller session API — the system confirmation opens directly with no “Open with” chooser, even on TVs where the installer screen cannot be launched directly by apps (some Sony/Google TV models)
+- **Smoother updates** (from v1.0.4): the in-app updater now opens the system installer directly — no more “Open with” chooser when a file manager also handles APK files (especially helpful on generic/OEM TVs)
 - **Quick Setup fixes for generic TVs:** Notification Access and Accessibility shortcuts now fall back gracefully on TVs whose Settings don't expose the standard screens (e.g. TCL/Realtek Android TV sets)
 - **Recording fix** (from v1.0.3): screen recordings report their true duration in players
 - **Longer video loops** (from v1.0.3): 30s loop segment (Segment Start adjustable), clearer repeat icon (“1” / “∞” / grey Off)
@@ -68,9 +69,9 @@ Track new movie and season releases day by day in a clean overlay, with Movies /
 1. **Fastest way (On-TV Downloader App):**
    - Open **Downloader** (by AFTVnews) on your Android TV / Google TV and enter code: **`5296203`** (always points to the latest signed release).
 2. **Or download manually:**
-   - Grab `ScreenEstate-TV-Launcher-v1.0.4.apk` from [**Releases**](https://github.com/baliboyish/Screen-Estate-TV-Launcher-Releases/releases) and install via File Manager / Send Files to TV, or via ADB:
+   - Grab `ScreenEstate-TV-Launcher-v1.0.5.apk` from [**Releases**](https://github.com/baliboyish/Screen-Estate-TV-Launcher-Releases/releases) and install via File Manager / Send Files to TV, or via ADB:
      ```bash
-     adb install -r -f ScreenEstate-TV-Launcher-v1.0.4.apk
+     adb install -r -f ScreenEstate-TV-Launcher-v1.0.5.apk
      ```
      *(Passing `-f` keeps the launcher on internal storage on TVs with USB adoptable storage so cold boots stay reliable.)*
 3. On first launch, follow the optional **1-screen Quick Setup** to set Screen Estate as your Default Home, enable Notification Access (for Now Playing), or enable Accessibility (for customizable Remote Capture).
